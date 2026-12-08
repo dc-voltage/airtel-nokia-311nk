@@ -1,5 +1,10 @@
 # Nokia FastMile 5G Outdoor CPE (AOD311NK) Toolkit — `apnctl`
 
+> [!CAUTION]
+> **IMPORTANT DISCLAIMER**
+> 
+> This repository and its linked content are strictly for educational and research purposes. We do not support, promote, or encourage any illegal activities or Terms of Service violations. Modifying your ODU/IDU devices or firmware carries inherent risks, including voiding your warranty or permanently bricking your device. Proceed entirely at your own risk. The devices used for this research were obtained from the second-hand/scrap market and are not associated with any active official ISP subscription. We strongly discourage anyone from retaining or modifying equipment that is still under an active service agreement.
+
 <p align="center">
   <a href="https://github.com/dc-voltage"><img src="https://img.shields.io/badge/Author-DC--Voltage-blue.svg?style=for-the-badge&logo=github" alt="Author"></a>
   <a href="#supported-hardware"><img src="https://img.shields.io/badge/Device-Nokia%20AOD311NK-orange.svg?style=for-the-badge&logo=nokia" alt="Device"></a>
